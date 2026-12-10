@@ -1,0 +1,14 @@
+*.pdf
+*.pptx
+*.docx
+*.xlsx
+*.mp4
+*.seq
+*.ab1
+~$*
+.env
+*cookie*
+*token*
+node_modules/
+.DS_Store
+Thumbs.db
